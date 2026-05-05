@@ -1,0 +1,11 @@
+{
+  "title": "Phase 1 — Core React model wrap-up",
+  "subtitle": "Time context + delayRender + Sequence abstractions + math + media",
+  "chapters": [
+    { "label": "1. Time context", "seconds": 10 },
+    { "label": "2. Loop & math", "seconds": 20 },
+    { "label": "3. Freeze & spring", "seconds": 15 },
+    { "label": "4. Media integration", "seconds": 15 }
+  ],
+  "fps": 30
+}
